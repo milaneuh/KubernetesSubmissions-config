@@ -62,10 +62,10 @@ patches:
 images:
 - name: TODO_APP/BACKEND
   newName: europe-north1-docker.pkg.dev/dwk-gke-513717/my-repository/todo-backend
-  newTag: staging-6331dcb43de11ef7be1d67487b2d0461041a9cfd
+  newTag: staging-c70f054d143e923a78853a84a208c4a436bffc79
 - name: TODO_APP/BROADCASTER
   newName: europe-north1-docker.pkg.dev/dwk-gke-513717/my-repository/broadcaster
-  newTag: staging-6331dcb43de11ef7be1d67487b2d0461041a9cfd
+  newTag: staging-c70f054d143e923a78853a84a208c4a436bffc79
 - name: TODO_APP/WEB
   newName: europe-north1-docker.pkg.dev/dwk-gke-513717/my-repository/todo-app
-  newTag: staging-6331dcb43de11ef7be1d67487b2d0461041a9cfd
+  newTag: staging-c70f054d143e923a78853a84a208c4a436bffc79
