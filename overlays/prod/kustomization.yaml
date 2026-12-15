@@ -7,10 +7,10 @@ resources:
 images:
 - name: TODO_APP/BACKEND
   newName: europe-north1-docker.pkg.dev/dwk-gke-513717/my-repository/todo-backend
-  newTag: 4.10-6331dcb43de11ef7be1d67487b2d0461041a9cfd
+  newTag: 5.1-6750ab92f8ea0b25bdaafd2fd3eadd150bd45aa0
 - name: TODO_APP/BROADCASTER
   newName: europe-north1-docker.pkg.dev/dwk-gke-513717/my-repository/broadcaster
-  newTag: 4.10-6331dcb43de11ef7be1d67487b2d0461041a9cfd
+  newTag: 5.1-6750ab92f8ea0b25bdaafd2fd3eadd150bd45aa0
 - name: TODO_APP/WEB
   newName: europe-north1-docker.pkg.dev/dwk-gke-513717/my-repository/todo-app
-  newTag: 4.10-6331dcb43de11ef7be1d67487b2d0461041a9cfd
+  newTag: 5.1-6750ab92f8ea0b25bdaafd2fd3eadd150bd45aa0
